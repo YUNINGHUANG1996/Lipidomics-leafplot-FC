@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+LPC_outputs/
+network_plots/
+.DS_Store
+data/
